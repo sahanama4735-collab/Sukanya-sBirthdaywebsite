@@ -1,0 +1,316 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday Bangaraa 🎂</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+overflow:hidden;
+background:
+linear-gradient(
+135deg,
+#050816,
+#1b0b3a,
+#240046,
+#09091f);
+position:relative;
+}
+
+/* Stars */
+
+body::before{
+content:'';
+position:absolute;
+width:200%;
+height:200%;
+background:
+radial-gradient(circle,#ffffff50 1px,transparent 1px);
+background-size:40px 40px;
+animation:stars 60s linear infinite;
+}
+
+@keyframes stars{
+from{transform:translateY(0);}
+to{transform:translateY(-500px);}
+}
+
+/* Container */
+
+.container{
+width:90%;
+max-width:1200px;
+display:flex;
+align-items:center;
+justify-content:center;
+gap:80px;
+z-index:2;
+}
+
+/* 3D Polaroid */
+
+.photo-box{
+position:relative;
+perspective:1500px;
+}
+
+.photo-box::before{
+content:'';
+position:absolute;
+width:450px;
+height:450px;
+left:50%;
+top:50%;
+transform:translate(-50%,-50%);
+border-radius:50%;
+
+background:
+conic-gradient(
+#ff69b4,
+#ffd700,
+#00ffff,
+#ff69b4);
+
+filter:blur(70px);
+opacity:.5;
+z-index:-1;
+}
+
+.photo-frame{
+width:340px;
+background:white;
+padding:15px 15px 60px;
+border-radius:12px;
+
+transform:
+rotate(-8deg)
+rotateY(-12deg);
+
+box-shadow:
+0 25px 50px rgba(0,0,0,.5);
+
+transition:.6s;
+}
+
+.photo-frame:hover{
+transform:
+rotate(0deg)
+rotateY(0deg)
+translateY(-15px);
+}
+
+.photo{
+width:100%;
+height:380px;
+object-fit:cover;
+border-radius:8px;
+display:block;
+}
+
+.polaroid-text{
+position:absolute;
+bottom:18px;
+left:0;
+width:100%;
+text-align:center;
+
+font-family:'Great Vibes',cursive;
+font-size:2rem;
+color:#333;
+}
+
+/* Content */
+
+.content{
+flex:1;
+max-width:600px;
+
+background:rgba(255,255,255,.08);
+backdrop-filter:blur(15px);
+
+padding:40px;
+border-radius:30px;
+
+border:1px solid rgba(255,255,255,.15);
+
+box-shadow:
+0 20px 40px rgba(0,0,0,.3);
+}
+
+/* Heading */
+
+.content h1{
+    font-family: 'Cormorant Garamond', serif;
+    font-size:2.5rem;
+    font-weight:500;
+    color:yellow;
+
+    text-shadow:
+    0 0 10px rgba(255,255,255,0.8),
+    0 0 25px rgba(255,215,0,0.6),
+    0 0 40px rgba(255,105,180,0.4);
+
+    margin-bottom:15px;
+}
+.typing{
+font-family:'Playfair Display', serif;
+font-size:2rem;
+color:white;
+margin-bottom:20px;
+}
+
+/* Wishes */
+
+.wish{
+color:#f4f4f4;
+font-size:1.1rem;
+line-height:2;
+
+background:rgba(255,255,255,.05);
+padding:25px;
+border-radius:20px;
+border:1px solid rgba(255,255,255,.08);
+}
+
+/* Final */
+
+.final{
+margin-top:25px;
+font-size:1.5rem;
+font-weight:600;
+color:white;
+text-align:center;
+}
+
+/* Button */
+.next-btn{
+display:inline-block;
+margin-top:25px;
+padding:14px 35px;
+
+background:rgba(255,255,255,.12);
+backdrop-filter:blur(12px);
+
+color:#fff;
+font-weight:600;
+text-decoration:none;
+
+border:1px solid rgba(255,255,255,.3);
+border-radius:50px;
+
+box-shadow:0 0 20px rgba(255,255,255,.25);
+
+transition:.3s;
+}
+
+.next-btn:hover{
+box-shadow:
+0 0 15px #fff,
+0 0 30px #ff69b4;
+
+transform:translateY(-3px);
+}
+
+/* Mobile */
+
+@media(max-width:900px){
+
+.container{
+flex-direction:column;
+gap:40px;
+}
+
+.content{
+text-align:center;
+}
+
+.content h1{
+font-size:3rem;
+}
+
+.photo-frame{
+width:280px;
+}
+
+.photo{
+height:320px;
+}
+
+.typing{
+font-size:1.5rem;
+}
+
+.wish{
+font-size:.95rem;
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="photo-box">
+
+<div class="photo-frame">
+
+<img src="S1.jpg" class="photo">
+
+<div class="polaroid-text">
+My Favorite Person 🤍
+</div>
+
+</div>
+
+</div>
+
+<div class="content">
+
+<h1>Happy Birthday Sukku🎀</h1>
+
+
+<div class="wish">
+
+<div class="typing">
+My Dearest One🤍
+</div>
+Happy Birthday🌸to the most precious person in my life😘
+Thank you for being such an amazing person😇. You deserve all the happiness in the world💋...
+
+<div class="final">
+Once Again Happiiieee Baddyy Sukku<br>
+Love you choo much ʕ•́ᴥ•̀ʔっ❤️
+</div>
+
+</div>
+
+<a href="feed.html" class="next-btn">
+Next Surprise🤍
+</a>
+
+</div>
+
+</div>
+
+</body>
+</html>
+

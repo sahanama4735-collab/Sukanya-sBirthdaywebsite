@@ -1,0 +1,279 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thank You For Always Being By My Side 🤍</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Great+Vibes&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+min-height:100vh;
+overflow:hidden;
+background:radial-gradient(circle at top,#2b1055,#120c2c,#000);
+display:flex;
+justify-content:center;
+align-items:center;
+font-family:'Poppins',sans-serif;
+position:relative;
+}
+
+/* Stars */
+body::before{
+content:"";
+position:absolute;
+width:100%;
+height:100%;
+background:
+radial-gradient(white 1px,transparent 1px);
+background-size:40px 40px;
+opacity:.4;
+animation:twinkle 5s linear infinite;
+}
+
+@keyframes twinkle{
+50%{opacity:.8;}
+}
+
+/* Main Container */
+.wings-container{
+position:relative;
+width:1000px;
+height:750px;
+display:flex;
+justify-content:center;
+align-items:center;
+}
+
+/* Wing Glow */
+.wing-glow{
+position:absolute;
+width:300px;
+height:550px;
+background:rgba(255,255,255,.08);
+filter:blur(40px);
+border-radius:50%;
+}
+
+.left{
+left:90px;
+transform:rotate(-25deg);
+}
+
+.right{
+right:90px;
+transform:rotate(25deg);
+}
+
+/* Center Photo */
+.center-photo{
+position:absolute;
+width:260px;
+height:260px;
+border-radius:50%;
+overflow:hidden;
+border:8px solid rgba(255,255,255,.7);
+box-shadow:
+0 0 30px #fff,
+0 0 60px #ffb6c1,
+0 0 100px #ff69b4;
+z-index:10;
+animation:float 4s ease-in-out infinite;
+}
+
+.center-photo img{
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+@keyframes float{
+50%{
+transform:translateY(-15px);
+}
+}
+
+/* Wing Photos */
+.photo{
+position:absolute;
+width:110px;
+height:110px;
+border-radius:25px;
+overflow:hidden;
+border:3px solid rgba(255,255,255,.6);
+box-shadow:0 0 20px rgba(255,255,255,.6);
+transition:.5s;
+cursor:pointer;
+}
+
+.photo:hover{
+transform:scale(1.15);
+box-shadow:
+0 0 25px white,
+0 0 50px pink;
+}
+
+.photo img{
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+/* Left Wing */
+.l1{left:180px;top:80px;}
+.l2{left:110px;top:180px;}
+.l3{left:70px;top:300px;}
+.l4{left:110px;top:420px;}
+.l5{left:180px;top:520px;}
+
+/* Right Wing */
+.r1{right:180px;top:80px;}
+.r2{right:110px;top:180px;}
+.r3{right:70px;top:300px;}
+.r4{right:110px;top:420px;}
+.r5{right:180px;top:520px;}
+
+/* Message */
+.message{
+position:absolute;
+bottom:10px;
+left:50%;
+transform:translateX(-50%);
+text-align:center;
+width:100%;
+color:white;
+z-index:20;
+}
+
+.message h1{
+font-family:'Great Vibes',cursive;
+font-size:2.5rem;
+text-shadow:
+0 0 15px white,
+0 0 30px pink;
+animation:glow 2s infinite alternate;
+}
+
+.message p{
+margin-top:700px;
+font-size:1.1rem;
+letter-spacing:1px;
+}
+
+@keyframes glow{
+from{
+text-shadow:
+0 0 10px white,
+0 0 20px pink;
+}
+to{
+text-shadow:
+0 0 20px white,
+0 0 40px pink,
+0 0 70px #ff69b4;
+}
+}
+
+/* Floating Hearts */
+.heart{
+position:absolute;
+font-size:20px;
+animation:floatHeart linear infinite;
+opacity:.8;
+}
+
+@keyframes floatHeart{
+from{
+transform:translateY(100vh);
+opacity:0;
+}
+to{
+transform:translateY(-100px);
+opacity:1;
+}
+}
+
+/* Responsive */
+@media(max-width:768px){
+
+.wings-container{
+transform:scale(.55);
+}
+
+.message h1{
+font-size:2rem;
+}
+
+.message p{
+font-size:.9rem;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<div class="wings-container">
+
+<div class="wing-glow left"></div>
+<div class="wing-glow right"></div>
+
+<!-- Left Wing -->
+<div class="photo l1"><img src="S1.jpg"></div>
+<div class="photo l2"><img src="S2.jpg"></div>
+<div class="photo l3"><img src="S3.jpg"></div>
+<div class="photo l4"><img src="S4.jpg"></div>
+<div class="photo l5"><img src="S5.jpg"></div>
+
+<!-- Center Photo -->
+<div class="center-photo">
+<img src="m.jpg">
+</div>
+
+<!-- Right Wing -->
+<div class="photo r1"><img src="m1.jpg"></div>
+<div class="photo r2"><img src="m2.jpg"></div>
+<div class="photo r3"><img src="m3.jpg"></div>
+<div class="photo r4"><img src="m4.jpg"></div>
+<div class="photo r5"><img src="m5.jpg"></div>
+
+<!-- Message -->
+<div class="message">
+<h1>Thank  You  For  Always  Being  By  My  Side❤️</h1>
+<p>You make every moment beautiful🤍...</p>
+</div>
+
+</div>
+
+<script>
+
+/* Floating Hearts */
+for(let i=0;i<35;i++){
+
+const heart=document.createElement("div");
+
+heart.classList.add("heart");
+heart.innerHTML="🤍";
+
+heart.style.left=Math.random()*100+"%";
+heart.style.animationDuration=(5+Math.random()*8)+"s";
+heart.style.fontSize=(15+Math.random()*25)+"px";
+
+document.body.appendChild(heart);
+}
+
+</script>
+
+</body>
+</html>
+

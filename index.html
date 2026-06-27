@@ -1,0 +1,342 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>3D Birthday Surprise 🎂</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+overflow:hidden;
+background:
+linear-gradient(
+135deg,
+#050816,
+#1b0b3a,
+#240046,
+#09091f);
+position:relative;
+}
+
+/* Stars */
+
+body::before{
+content:'';
+position:absolute;
+width:200%;
+height:200%;
+background:
+radial-gradient(circle,#ffffff50 1px,transparent 1px);
+background-size:40px 40px;
+animation:stars 60s linear infinite;
+}
+
+@keyframes stars{
+from{transform:translateY(0);}
+to{transform:translateY(-500px);}
+}
+
+/* Container */
+
+.container{
+width:90%;
+max-width:1200px;
+display:flex;
+align-items:center;
+justify-content:center;
+gap:80px;
+z-index:2;
+}
+
+/* ===================
+   CARD
+=================== */
+
+.card{
+    position:relative;
+    z-index:100;
+
+    width:50%;
+    max-width:650px;
+    min-width:340px;
+
+    padding:50px 45px;
+
+    text-align:center;
+
+    background:rgba(255,255,255,0.12);
+    backdrop-filter:blur(20px);
+    -webkit-backdrop-filter:blur(20px);
+
+    border-radius:35px;
+
+    /* White Outline */
+    border:2px solid rgba(255,255,255,0.9);
+
+    /* White Glow */
+    box-shadow:
+        0 0 0 2px rgba(255,255,255,0.25),
+        0 0 20px rgba(255,255,255,0.45),
+        0 15px 40px rgba(0,0,0,0.35);
+
+    overflow:hidden;
+    transition:0.4s ease;
+}
+
+/* Animated Outline */
+.card::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    border-radius:35px;
+    padding:2px;
+
+    background:linear-gradient(
+        135deg,
+        rgba(255,255,255,1),
+        rgba(255,255,255,0.4),
+        rgba(255,255,255,1)
+    );
+
+    -webkit-mask:
+        linear-gradient(#fff 0 0) content-box,
+        linear-gradient(#fff 0 0);
+
+    -webkit-mask-composite:xor;
+            mask-composite:exclude;
+
+    pointer-events:none;
+}
+
+/* Hover */
+.card:hover{
+    transform:translateY(-6px);
+
+    box-shadow:
+        0 0 0 2px rgba(255,255,255,0.5),
+        0 0 35px rgba(255,255,255,0.7),
+        0 20px 50px rgba(0,0,0,0.4);
+}
+
+.title{
+
+    color:white;
+    font-size:2rem;
+     font-family:'Poppins', sans-serif;
+    text-shadow:
+    0 0 10px black,
+    0 0 20px black,
+    0 0 50px black;
+}
+
+.subtitle{
+    color:white;
+    margin-top:10px;
+      font-weight:800;
+}
+
+
+
+p{
+    color:white;
+    line-height:1.8;
+    margin:20px 0;
+  font-weight:700;
+}
+
+/* Buttons */
+
+.btn{
+    display:inline-block;
+    padding:15px 38px;
+    margin:12px;
+    border-radius:50px;
+    border:none;
+    cursor:pointer;
+    text-decoration:none;
+    font-size:15px;
+    font-weight:700;
+    letter-spacing:1px;
+    color:white;
+
+    background:linear-gradient(
+        135deg,
+        #ff5ea8,
+        #ff8ecf,
+        #b26cff
+    );
+
+    box-shadow:
+        0 10px 25px rgba(255,94,168,.35),
+        inset 0 1px 2px rgba(255,255,255,.4);
+
+    transition:.35s ease;
+}
+
+.btn:hover{
+    transform:
+        translateY(-5px)
+        scale(1.08);
+
+    box-shadow:
+        0 15px 35px rgba(255,94,168,.5),
+        0 0 25px rgba(255,142,207,.5);
+}
+
+.btn:active{
+    transform:scale(.96);
+}
+
+/* BOTH BUTTONS SAME STYLE */
+
+.yes{
+    background:linear-gradient(
+        135deg,
+        #ff5ea8,
+        #ff8ecf,
+        #b26cff
+    );
+}
+
+.no{
+    background:linear-gradient(
+        135deg,
+        #ff5ea8,
+        #ff8ecf,
+        #b26cff
+    );
+    color:white;
+}
+
+.footer{
+    margin-top:25px;
+    color:white;
+
+    font-size:1.5rem;
+    font-weight:800;
+
+    text-shadow:
+    0 0 10px black,
+    0 0 20px black,
+    0 0 40px black;
+}
+
+
+
+
+
+</style>
+</head>
+<body>
+
+<div class="background3d">
+
+    <div class="orb orb1"></div>
+    <div class="orb orb2"></div>
+    <div class="orb orb3"></div>
+
+</div>
+
+<div class="card">
+
+    <h1 class="title">
+       Will You Always Be My Best Friend?🎀
+    </h1>
+
+    <div class="subtitle">
+        My Favourite Person 
+    </div>
+
+   
+    <p>
+You are one of the most special people in my lifeʕっ•ᴥ•ʔっ ❤️
+    </p>
+
+<a href="swish.html" class="btn yes">
+    Yes 
+</a>
+
+<button class="btn no" id="noBtn">
+    No
+</button>
+
+
+
+    <div class="footer">
+        Made with ❤️ Just For You
+    </div>
+
+</div>
+
+<script>
+
+/* Create Particles */
+
+for(let i=0;i<80;i++){
+
+    let p=document.createElement("div");
+
+    p.classList.add("particle");
+
+    p.style.left=Math.random()*100+"%";
+    p.style.top=Math.random()*100+"%";
+
+    p.style.animationDuration=
+    (5+Math.random()*10)+"s";
+
+    document.querySelector(".background3d")
+    .appendChild(p);
+}
+
+/* Moving NO Button */
+
+const noBtn=document.getElementById("noBtn");
+const card=document.querySelector(".card");
+
+function moveButton(){
+
+    const rect=card.getBoundingClientRect();
+
+    const x=Math.random()*(rect.width-120);
+    const y=Math.random()*(rect.height-80);
+
+    noBtn.style.position="absolute";
+    noBtn.style.left=x+"px";
+    noBtn.style.top=y+"px";
+}
+
+noBtn.addEventListener("mouseenter",moveButton);
+
+/* Mouse 3D Tilt */
+
+document.addEventListener("mousemove",(e)=>{
+
+    let x=
+    (window.innerWidth/2-e.pageX)/30;
+
+    let y=
+    (window.innerHeight/2-e.pageY)/30;
+
+    card.style.transform=
+    `rotateY(${x}deg)
+     rotateX(${-y}deg)`;
+});
+
+</script>
+
+</body>
+</html> 
